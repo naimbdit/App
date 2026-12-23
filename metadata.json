@@ -1,0 +1,6 @@
+{
+  "name": "IP Checker",
+  "description": "IP Checker and network security tools app with real public IP lookup, VPN/Proxy detection, DNS & WebRTC leak tests, speed test, IP history, and rewarded points.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,168 @@
+<resources>
+    <string name="app_name">IP Checker</string>
+    <string name="app_tagline">Network Tools &amp; More</string>
+    <string name="app_slogan">Fast • Secure • Reliable</string>
+    <string name="app_version_value">1.0.0</string>
+    <string name="developer_name">Prime App Studio</string>
+    <string name="developer_website">https://www.primeliveapp.com</string>
+    <string name="developer_website_display">www.primeliveapp.com</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_rewards">Rewards</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Dashboard -->
+    <string name="public_ip_label">Your Public IP Address</string>
+    <string name="ip_loading">Detecting…</string>
+    <string name="ip_unknown">Unknown</string>
+    <string name="ipv4_badge">IPv4</string>
+    <string name="ipv6_badge">IPv6</string>
+    <string name="btn_copy_ip">Copy IP</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="ip_copied">IP address copied to clipboard</string>
+    <string name="ipv6_label_prefix">IPv6: %1$s</string>
+    <string name="ipv6_unavailable">IPv6: Unavailable</string>
+    <string name="isp_prefix">ISP: %1$s</string>
+    <string name="security_status_title">Security Status</string>
+    <string name="security_status_checking">Checking network security…</string>
+    <string name="security_status_safe">No VPN / Proxy Detected</string>
+    <string name="security_status_vpn">VPN Connection Detected</string>
+    <string name="security_status_proxy">Proxy / Hosting IP Detected</string>
+    <string name="security_status_vpn_proxy">VPN &amp; Proxy Signals Detected</string>
+    <string name="security_status_unknown">Unable to verify security status</string>
+    <string name="network_info_title">Network Information</string>
+    <string name="label_ip_type">IP Type</string>
+    <string name="label_dns">DNS</string>
+    <string name="label_connection">Connection</string>
+    <string name="label_asn">ASN</string>
+    <string name="quick_tools_title">Quick Tools</string>
+    <string name="quick_ip_lookup">IP\nLookup</string>
+    <string name="quick_dns_test">DNS\nTest</string>
+    <string name="quick_webrtc_test">WebRTC\nTest</string>
+    <string name="error_network_generic">Unable to fetch IP info. Check your connection and retry.</string>
+    <string name="btn_retry">Retry</string>
+    <string name="content_desc_logo">IP Checker logo</string>
+    <string name="content_desc_settings">Open Settings</string>
+    <string name="content_desc_back">Navigate back</string>
+    <string name="content_desc_reward_chest">Treasure chest reward illustration</string>
+    <string name="content_desc_world_map">World map background</string>
+    <string name="content_desc_security_badge">Security status indicator</string>
+    <string name="content_desc_delete_history">Clear all IP history</string>
+    <string name="content_desc_diamond">Points diamond icon</string>
+    <string name="content_desc_rewards">Rewards icon</string>
+    <string name="content_desc_chevron">Open item</string>
+
+    <!-- Network Tools -->
+    <string name="tools_screen_title">Network Tools</string>
+    <string name="tool_ip_lookup_title">IP Lookup</string>
+    <string name="tool_ip_lookup_sub">Find IP details</string>
+    <string name="tool_dns_lookup_title">DNS Lookup</string>
+    <string name="tool_dns_lookup_sub">Check DNS info</string>
+    <string name="tool_ping_test_title">Ping Test</string>
+    <string name="tool_ping_test_sub">Check latency</string>
+    <string name="tool_speed_test_title">Speed Test</string>
+    <string name="tool_speed_test_sub">Test Internet speed</string>
+    <string name="tool_vpn_check_title">VPN Check</string>
+    <string name="tool_vpn_check_sub">Detect VPN</string>
+    <string name="tool_proxy_check_title">Proxy Check</string>
+    <string name="tool_proxy_check_sub">Find Proxy</string>
+    <string name="tool_dns_leak_title">DNS Leak Test</string>
+    <string name="tool_dns_leak_sub">Check DNS leaks</string>
+    <string name="tool_webrtc_test_title">WebRTC Test</string>
+    <string name="tool_webrtc_test_sub">Check WebRTC</string>
+    <string name="tool_ipv4_test_title">IPv4 Test</string>
+    <string name="tool_ipv4_test_sub">Verify IPv4 support</string>
+    <string name="tool_ipv6_test_title">IPv6 Test</string>
+    <string name="tool_ipv6_test_sub">Verify IPv6 support</string>
+    <string name="btn_run_test">Run Test</string>
+    <string name="btn_running_test">Testing…</string>
+    <string name="hint_ip_or_domain">Enter IP address (leave blank for yours)</string>
+    <string name="hint_domain">Enter domain (e.g. google.com)</string>
+    <string name="hint_ping_host">Enter host (e.g. 1.1.1.1)</string>
+    <string name="sponsored_badge">Ad</string>
+    <string name="native_ad_loading">Loading sponsored content…</string>
+
+    <!-- Rewards Center -->
+    <string name="rewards_screen_title">Rewards Center</string>
+    <string name="your_points_label">Your Points</string>
+    <string name="watch_video_ads">Watch Video Ads</string>
+    <string name="earn_points_subtitle">Earn Points</string>
+    <string name="points_history_title">Points History</string>
+    <string name="view_all">View all</string>
+    <string name="reward_points_video_title">Points from Video Ad</string>
+    <string name="reward_empty_title">No Reward History Yet</string>
+    <string name="reward_empty_subtitle">Watch a video ad to start earning internal app points.</string>
+    <string name="reward_ad_unavailable">No rewarded video is available right now. Please try again shortly.</string>
+    <string name="reward_ad_loading">Loading video ad…</string>
+    <string name="reward_ad_cancelled">Video closed before completion. No points were awarded.</string>
+    <string name="reward_ad_success">+%1$d points added to your balance!</string>
+    <plurals name="reward_points_added">
+        <item quantity="one">+%1$d point added to your balance!</item>
+        <item quantity="other">+%1$d points added to your balance!</item>
+    </plurals>
+    <string name="reward_earned_title">Reward Earned!</string>
+    <string name="show_less">Show less</string>
+    <string name="action_ok">Awesome</string>
+    <string name="action_open_store">Open Store</string>
+    <string name="error_no_browser">No browser app available.</string>
+    <string name="value_with_colon">:  %1$s</string>
+    <string name="points_initial_zero">0</string>
+    <string name="speed_initial_zero">0.00 Mbps</string>
+    <string name="tool_test_failed_title">Test Failed</string>
+    <string name="reward_delta_format">%1$s%2$d</string>
+    <string name="reward_disclaimer">Points are internal app rewards only and have no cash value or monetary withdrawal.</string>
+
+    <!-- IP History -->
+    <string name="history_screen_title">IP History</string>
+    <string name="btn_clear_history">Clear History</string>
+    <string name="history_empty_title">No IP History Yet</string>
+    <string name="history_empty_subtitle">Checked public IP addresses will appear here automatically.</string>
+    <string name="clear_history_dialog_title">Clear IP History?</string>
+    <string name="clear_history_dialog_msg">This will permanently remove all saved IP check records from this device.</string>
+    <string name="action_clear">Clear All</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="history_cleared">IP history cleared</string>
+    <string name="history_detail_title">IP Details</string>
+
+    <!-- Settings -->
+    <string name="settings_screen_title">Settings</string>
+    <string name="setting_theme_title">App Theme</string>
+    <string name="setting_theme_dark">Dark Mode</string>
+    <string name="setting_theme_light">Light Mode</string>
+    <string name="setting_auto_refresh_title">Auto Refresh</string>
+    <string name="setting_auto_refresh_sub">Update IP Automatically</string>
+    <string name="setting_notifications_title">Notifications</string>
+    <string name="setting_notifications_sub">Get Alerts &amp; Updates</string>
+    <string name="setting_notifications_enabled">Notifications enabled</string>
+    <string name="setting_notifications_disabled">Notifications disabled</string>
+    <string name="setting_notifications_permission_needed">Notification permission denied in system settings</string>
+    <string name="setting_about_title">About App</string>
+    <string name="setting_about_sub">Version %1$s</string>
+    <string name="setting_privacy_title">Privacy Policy</string>
+    <string name="setting_privacy_sub">Read Our Policy</string>
+    <string name="setting_share_title">Share App</string>
+    <string name="setting_share_sub">Share with Friends</string>
+    <string name="share_app_message">Check out IP Checker — inspect your public IP, VPN/Proxy status, DNS &amp; WebRTC leaks, latency, and internet speed.</string>
+
+    <!-- About App -->
+    <string name="about_app_title">About App</string>
+    <string name="about_description">IP Checker helps you find your public IP, check VPN, Proxy, DNS and more. Keep your network information safe and secure!</string>
+    <string name="about_label_version">Version</string>
+    <string name="about_label_developer">Developer</string>
+    <string name="about_label_website">Website</string>
+    <string name="btn_rate_us">Rate Us</string>
+    <string name="rate_dialog_msg">Enjoying IP Checker? Thank you for your support!</string>
+
+    <!-- Privacy Policy -->
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="privacy_policy_body">IP Checker is designed with data minimization in mind.\n\n1. Network Information\nWhen you open the app or run a diagnostic tool, IP Checker connects over HTTPS to public network intelligence endpoints (such as ipwho.is, api4/api6.ipify.org, dns.google, and Cloudflare speed test endpoints) and Google STUN servers to measure connectivity, IP geolocation, DNS details, and latency. No GPS or device location permissions are requested.\n\n2. Local Storage\nChecked IP history, reward point balances, reward transactions, and app preferences are stored locally on your device using Room Database and private SharedPreferences. You may clear IP history at any time.\n\n3. Advertising (Google AdMob)\nThis app displays ads served by Google Mobile Ads SDK (Adaptive Banner, Native, and Rewarded Video ads). AdMob may process advertising identifiers and diagnostics in accordance with Google\'s Privacy Policy. During development, Google test ad units are active.\n\n4. Rewards\nPoints earned inside Rewards Center are internal app points only. They have no monetary value and cannot be exchanged for cash. In production deployments, rewarded ad completions should be validated with AdMob Server-Side Verification (SSV).\n\n5. Security Test Limitations\nVPN, Proxy, DNS leak, and WebRTC leak checks are probabilistic diagnostic tools based on observable network signals and public intelligence. No client-only test can detect every proxy, VPN, or leak configuration.\n\n6. Permissions\nOnly INTERNET, ACCESS_NETWORK_STATE, and optional POST_NOTIFICATIONS (Android 13+) are declared. Location, camera, microphone, and broad storage permissions are never requested.</string>
+
+    <!-- Disclaimers & Labels -->
+    <string name="disclaimer_vpn">Note: VPN detection is probabilistic and inspects active network transports, tunnel interfaces, and public ASN/hosting signals. Some stealth or split-tunnel VPNs may not be detected.</string>
+    <string name="disclaimer_proxy">Note: Proxy detection combines local HTTP proxy settings with public ISP/organization intelligence. Transparent or residential proxies cannot always be identified.</string>
+    <string name="disclaimer_dns_leak">Note: Compares configured system DNS resolvers against a DNS-over-HTTPS query and inspects resolver ASN/ISP ownership. Full multi-authoritative leak detection requires a dedicated backend resolver cluster.</string>
+    <string name="disclaimer_webrtc">Note: Performs a real RFC 5389 UDP STUN Binding Request to Google STUN servers and compares the reflected public IP with your HTTP public IP. Browser WebView ICE behavior may differ on networks blocking UDP.</string>
+</resources>

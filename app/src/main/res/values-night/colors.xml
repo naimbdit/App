@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Dark Theme matching the IP Checker reference specification -->
+    <color name="bg_primary">#080D18</color>
+    <color name="bg_surface">#111B2B</color>
+    <color name="bg_surface_elevated">#162338</color>
+    <color name="bg_nav">#0C1424</color>
+    <color name="card_border">#1E3A5F</color>
+    <color name="card_border_subtle">#182B47</color>
+    <color name="divider_color">#1A2C47</color>
+
+    <color name="accent_cyan">#00D5FF</color>
+    <color name="accent_cyan_bright">#3AE2FF</color>
+    <color name="accent_blue">#1580FF</color>
+    <color name="accent_blue_dark">#0D5BD6</color>
+
+    <color name="status_success">#20D99A</color>
+    <color name="status_success_bg">#0D2B28</color>
+    <color name="status_success_border">#1F9C77</color>
+    <color name="status_warning">#FFB547</color>
+    <color name="status_warning_bg">#2E2312</color>
+    <color name="status_warning_border">#B87B22</color>
+    <color name="status_error">#FF5364</color>
+    <color name="status_error_bg">#2E141B</color>
+    <color name="status_error_border">#B83242</color>
+
+    <color name="text_primary">#F4F8FF</color>
+    <color name="text_secondary">#9FB2CC</color>
+    <color name="text_muted">#6D82A1</color>
+    <color name="text_on_accent">#04131E</color>
+    <color name="text_gold">#FFD43B</color>
+
+    <color name="badge_ad_bg">#FFC83D</color>
+    <color name="badge_ad_text">#1A1400</color>
+    <color name="nav_icon_inactive">#7F93B0</color>
+</resources>

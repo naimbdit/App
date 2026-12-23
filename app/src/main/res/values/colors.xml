@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Signature Dark Palette (also default night colors overridden in values-night) -->
+    <color name="bg_primary">#F2F6FC</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_surface_elevated">#E8EFFA</color>
+    <color name="bg_nav">#FFFFFF</color>
+    <color name="card_border">#C9DAF0</color>
+    <color name="card_border_subtle">#D8E4F3</color>
+    <color name="divider_color">#D5E1EF</color>
+
+    <color name="accent_cyan">#009FC7</color>
+    <color name="accent_cyan_bright">#00D5FF</color>
+    <color name="accent_blue">#1479FF</color>
+    <color name="accent_blue_dark">#0D5BD6</color>
+
+    <color name="status_success">#12B880</color>
+    <color name="status_success_bg">#E0F8F0</color>
+    <color name="status_success_border">#5AD9AD</color>
+    <color name="status_warning">#E6951C</color>
+    <color name="status_warning_bg">#FFF4E0</color>
+    <color name="status_warning_border">#FFB547</color>
+    <color name="status_error">#E6394C</color>
+    <color name="status_error_bg">#FDE8EB</color>
+    <color name="status_error_border">#FF5364</color>
+
+    <color name="text_primary">#0B1628</color>
+    <color name="text_secondary">#4C6280</color>
+    <color name="text_muted">#7489A5</color>
+    <color name="text_on_accent">#04131E</color>
+    <color name="text_gold">#E6A800</color>
+
+    <color name="badge_ad_bg">#FFC83D</color>
+    <color name="badge_ad_text">#1A1400</color>
+    <color name="nav_icon_inactive">#7388A4</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Fixed Dark colors for always-dark hero cards -->
+    <color name="navy_deep">#080D18</color>
+    <color name="navy_card">#111B2B</color>
+    <color name="cyan_neon">#00D5FF</color>
+    <color name="gold_bright">#FFD43B</color>
+</resources>
