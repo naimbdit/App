@@ -65,7 +65,7 @@ jobs:
         run: chmod +x gradlew
 
       - name: Run unit tests and build debug APK
-        run: ./gradlew testDebugUnitTest assembleDebug --no-daemon --stacktrace --console=plain
+        run: ./gradlew testDebugUnitTest assembleDebug --no-daemon --no-configuration-cache --stacktrace --console=plain
 
       - name: Upload unit test reports on failure
         if: failure()
@@ -103,7 +103,7 @@ jobs:
           KEYSTORE_PATH: ${{ github.workspace }}/my-upload-key.jks
           STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-        run: ./gradlew assembleRelease bundleRelease --no-daemon
+        run: ./gradlew assembleRelease bundleRelease --no-daemon --no-configuration-cache --stacktrace --console=plain
 
       - name: Upload signed release artifacts
         if: steps.signing.outputs.configured == 'true'
