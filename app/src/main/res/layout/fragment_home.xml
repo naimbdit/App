@@ -103,16 +103,21 @@
 
                     <TextView
                         android:id="@+id/tv_public_ip"
-                        android:layout_width="wrap_content"
+                        android:layout_width="0dp"
                         android:layout_height="wrap_content"
+                        android:layout_weight="1"
                         android:ellipsize="middle"
                         android:fontFamily="sans-serif-medium"
+                        android:gravity="center"
                         android:maxLines="1"
                         android:text="@string/ip_loading"
                         android:textColor="@color/cyan_neon"
-                        android:textIsSelectable="true"
                         android:textSize="26sp"
-                        android:textStyle="bold" />
+                        android:textStyle="bold"
+                        app:autoSizeMaxTextSize="26sp"
+                        app:autoSizeMinTextSize="13sp"
+                        app:autoSizeStepGranularity="1sp"
+                        app:autoSizeTextType="uniform" />
 
                     <TextView
                         android:id="@+id/tv_ip_version_badge"
@@ -130,10 +135,11 @@
 
                 <TextView
                     android:id="@+id/tv_ipv6_secondary"
-                    android:layout_width="wrap_content"
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
                     android:ellipsize="middle"
+                    android:gravity="center"
                     android:maxLines="1"
                     android:textColor="@color/text_muted"
                     android:textSize="11sp"

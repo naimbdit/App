@@ -57,16 +57,18 @@ class IpRepository(
                             resp.message ?: context.getString(R.string.error_network_generic)
                         )
                     }
-                    val ipv4 = ipv4Deferred.await()
-                    val ipv6 = ipv6Deferred.await()
-                    val primaryIp = resp.ip?.takeIf { it.isNotBlank() }
-                        ?: ipv4?.takeIf { it.isNotBlank() }
-                        ?: ipv6?.takeIf { it.isNotBlank() }
+                    val ipv4 = ipv4Deferred.await()?.trim()?.takeIf { it.isNotBlank() && !it.contains(":") }
+                    val ipv6 = ipv6Deferred.await()?.trim()?.takeIf { it.isNotBlank() && it.contains(":") }
+                    val respIp = resp.ip?.trim()?.takeIf { it.isNotBlank() }
+                    val primaryIp = ipv4
+                        ?: respIp?.takeIf { !it.contains(":") }
+                        ?: respIp
+                        ?: ipv6
                         ?: throw IllegalStateException(
                             context.getString(R.string.error_network_generic)
                         )
-                    val detectedIpv6 = ipv6?.takeIf { it.contains(":") }
-                        ?: if (primaryIp.contains(":")) primaryIp else null
+                    val detectedIpv6 = ipv6
+                        ?: respIp?.takeIf { it.contains(":") }
 
                     mapToIpInfo(
                         resp = resp,
@@ -186,8 +188,7 @@ class IpRepository(
         val unknown = context.getString(R.string.ip_unknown)
         val dnsServers = readSystemDnsServers()
         val connectionType = readConnectionType()
-        val ipType = resp.type?.takeIf { it.isNotBlank() }
-            ?: if (overrideIp.contains(":")) "IPv6" else "IPv4"
+        val ipType = if (overrideIp.contains(":")) "IPv6" else "IPv4"
         val security = evaluateSecurity(resp)
 
         return IpInfo(
